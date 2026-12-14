@@ -1,6 +1,10 @@
+import sys
+from pathlib import Path
 import streamlit as st
 import time
-from agents import build_reader_agent, build_search_agent, writer_chain, critic_chain
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from core.agents import build_reader_agent, build_search_agent, writer_chain, critic_chain
 
 # ── Page config ──────────────────────────────────────────────────────────────
 st.set_page_config(

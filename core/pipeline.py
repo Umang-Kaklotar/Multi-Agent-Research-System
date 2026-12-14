@@ -1,4 +1,4 @@
-from agents import build_reader_agent , build_search_agent , writer_chain , critic_chain
+from core.agents import build_reader_agent , build_search_agent , writer_chain , critic_chain
 
 def run_research_pipeline(topic : str) -> dict:
 
@@ -72,4 +72,3 @@ def run_research_pipeline(topic : str) -> dict:
 if __name__ == "__main__":
     topic = input("\n Enter a research topic : ")
     run_research_pipeline(topic)
-

@@ -1,3 +1,10 @@
+# FastAPI & Server
+fastapi>=0.110.0
+uvicorn>=0.27.0
+
+# Streamlit UI
+streamlit>=1.35.0
+
 # Core LLM + LangChain ecosystem
 langchain>=0.2.0
 langchain-core>=0.2.0
